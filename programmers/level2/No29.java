@@ -1,4 +1,5 @@
 package level2;
+import java.util.Arrays;
 /*
 문제: 전화번호 목록
 
@@ -21,8 +22,6 @@ package level2;
 - 사전순 정렬의 특성을 활용해 모든 번호 쌍을 비교하지 않고 해결했다.
 */
 public class No29 {
-    import java.util.Arrays;
-
     class Solution {
         public boolean solution(String[] phone_book) {
             Arrays.sort(phone_book);
